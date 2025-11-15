@@ -1,0 +1,45 @@
+.app-container { width: 100%; max-width: 600px; height: 90vh; background-color: #fff; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); display: flex; flex-direction: column; overflow: hidden; }
+h1 { text-align: center; padding: 15px; margin: 0; background-color: #5b63d1; color: white; font-size: 1.2em; }
+.connection-setup { padding: 30px; display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
+input[type="text"] { padding: 12px; border: 1px solid #ddd; border-radius: 4px; font-size: 1em; }
+button { padding: 12px 15px; border: none; background-color: #5b63d1; color: white; border-radius: 4px; cursor: pointer; font-size: 1em; transition: background-color 0.2s; }
+button:hover { background-color: #4a51b1; }
+.chat-container { padding-bottom: 0; }
+.messages { flex-grow: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.message { padding: 8px 14px; border-radius: 18px; max-width: 75%; word-wrap: break-word; }
+.message .username { font-weight: bold; font-size: 0.85em; margin-bottom: 3px; color: #333; }
+.message-sent { background-color: #5b63d1; color: white; align-self: flex-end; }
+.message-sent .username { display: none; }
+.message-received { background-color: #e5e5ea; color: #333; align-self: flex-start; }
+.message-form { display: flex; padding: 15px; border-top: 1px solid #eee; background-color: #f9f9f9; }
+.message-form input { flex-grow: 1; margin-right: 10px; }
+.status { padding: 8px; text-align: center; background-color: #f0f0f0; font-size: 0.8em; color: #666; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f4f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+/* ... add these styles to your existing file ... */
+
+.message-form {
+  align-items: center;
+}
+
+.attach-btn {
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  padding: 0 10px;
+  color: #555;
+}
+
+.media-content {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 5px;
+}
